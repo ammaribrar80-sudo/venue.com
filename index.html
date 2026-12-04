@@ -4,10 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Venue.com</title>
-<meta name="description" content="Find verified wedding venues, caterers, decorators, photographers and more. Compare real prices, claim exclusive offers." />
+<meta name="description" content="Explore wedding planning examples, save ideas, and plan your celebration around Asansol and nearby areas." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --maroon:#7a1f3d; --maroon-dark:#5d1730;
@@ -18,7 +18,7 @@
   --shadow:0 1px 2px rgba(36,27,22,.06), 0 8px 24px rgba(36,27,22,.08);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+body{font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;line-height:1.2;font-weight:700}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
@@ -42,6 +42,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(251,247,240,.92);backdro
 .btn-ghost:hover{border-color:var(--maroon);color:var(--maroon)}
 .btn-sm{padding:8px 14px;font-size:13.5px;border-radius:10px}
 .btn-block{width:100%}
+.btn:disabled{opacity:.65;cursor:wait;transform:none}
 
 /* ---------- HERO ---------- */
 .hero{padding:56px 0 40px;background:
@@ -175,20 +176,76 @@ footer .bottom{border-top:1px solid #3a2f28;margin-top:30px;padding-top:20px;fon
 #toast.show{transform:translate(-50%,0)}
 .empty{text-align:center;padding:60px 20px;color:var(--muted)}
 .empty h3{margin-bottom:8px;color:var(--ink)}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{background:#fcfaf7}
+header{background:rgba(252,250,247,.94)}
+.nav{height:72px}
+.logo{font-size:21px;letter-spacing:-.4px}
+.logo .dot{width:9px;height:9px;box-shadow:0 0 0 4px rgba(197,161,91,.16)}
+.btn{border-radius:11px}
+.hero{padding:76px 0 58px;background:radial-gradient(800px 400px at 5% 0%,rgba(244,234,213,.78),transparent 63%),radial-gradient(760px 400px at 100% 10%,rgba(239,222,228,.76),transparent 60%),linear-gradient(180deg,#fcfaf7,#f8f3eb)}
+.hero .eyebrow{border-color:#e9d8b8;color:#6b4c23;background:#fffdf9}
+.hero h1{max-width:760px;font-size:clamp(38px,6.2vw,68px);letter-spacing:-1.6px}
+.hero p.sub{max-width:590px;font-size:17px}
+.searchbar{padding:10px;border-radius:16px}
+.searchbar .field{min-height:60px}
+.searchbar .btn-primary{padding:15px 22px}
+@media(min-width:760px){.hero .searchbar{grid-template-columns:repeat(4,minmax(0,1fr)) auto}}
+section.block{padding:54px 0}
+.sec-head{margin-bottom:24px}
+.cats{padding:2px 2px 10px}
+.cat{border-radius:999px;padding:10px 15px}
+.cat .ic{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:var(--gold-soft);color:#674d20;font-size:11px;font-weight:800}
+.grid{gap:18px}
+.card{border-radius:18px;box-shadow:0 1px 3px rgba(36,27,22,.04)}
+.card:hover{transform:translateY(-4px)}
+.card .thumb{aspect-ratio:16/10;background:linear-gradient(135deg,#eee4d6,#ead9d4)}
+.card .thumb img{transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.035)}
+.badge{color:#694823}
+.badge.demo{background:#fffaf0;color:#694823}
+.card .body{padding:18px}
+.card h4{font-size:18px}
+.card-link{display:block}
+.cat-mark{display:inline-grid;width:22px;height:22px;place-items:center;border-radius:50%;background:var(--gold-soft);color:#674d20;font-size:10px;font-weight:800}
+.sample-note{font-size:11.5px;color:#755e3a;font-weight:700;letter-spacing:.02em}
+.price{font-size:13px!important}
+.field select:focus-visible,.field input:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(117,44,67,.3);outline-offset:2px}
+.planner-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:start}
+.checklist{display:grid;gap:9px}
+.check-item{display:flex;align-items:flex-start;gap:12px;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.check-item input{margin-top:4px;accent-color:var(--maroon);width:17px;height:17px}
+.check-item.done span{text-decoration:line-through;color:var(--muted)}
+.progress-track{height:8px;border-radius:9px;background:#eee7dd;overflow:hidden}
+.progress-track span{display:block;height:100%;background:var(--maroon);border-radius:inherit}
+.search-tools{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr auto;gap:8px;margin-top:12px}
+.search-tools .field{border:1px solid var(--line);background:#fff}
+.saved-btn{align-self:flex-start;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:700}
+.saved-btn.active{color:var(--maroon);border-color:#d9bdc6;background:#fbf2f5}
+.disclaimer{border:1px solid #e8d8b8;background:#fffaf0;color:#65563f;border-radius:12px;padding:12px 15px;font-size:13px}
+@media(max-width:760px){.nav{height:62px;gap:8px}.nav select{max-width:112px;padding:7px 6px;font-size:12px}.nav .btn{padding:8px 10px;font-size:12px}.hero{padding:52px 0 38px}section.block{padding:38px 0}.planner-grid{grid-template-columns:1fr}.search-tools{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.nav select{display:none}.nav .logo{font-size:18px}}
+@media(max-width:899px){.sticky{position:static}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a href="#/" class="logo"><span class="dot"></span> ShaadiSetu</a>
+    <a href="#/" class="logo"><span class="dot"></span> venue.com</a>
     <div class="nav-spacer"></div>
     <select id="navCity" aria-label="Select city">
-      <option value="Delhi NCR">Delhi NCR</option>
-      <option value="Jaipur">Jaipur</option>
-      <option value="Mumbai">Mumbai</option>
+      <option value="all">All cities</option>
+      <option value="Asansol">Asansol</option>
+      <option value="Burnpur">Burnpur</option>
+      <option value="Raniganj">Raniganj</option>
+      <option value="Durgapur">Durgapur</option>
+      <option value="Kulti">Kulti</option>
+      <option value="Barakar">Barakar</option>
     </select>
-    <a href="#/list" class="btn btn-primary btn-sm">List your business</a>
+    <a href="#/planner" class="btn btn-ghost btn-sm">My plan</a>
+    <a href="#/list" class="btn btn-primary btn-sm">For vendors</a>
   </div>
 </header>
 
@@ -198,177 +255,149 @@ footer .bottom{border-top:1px solid #3a2f28;margin-top:30px;padding-top:20px;fon
   <div class="wrap">
     <div class="cols">
       <div>
-        <div class="logo" style="color:#fff"><span class="dot"></span> ShaadiSetu</div>
-        <p style="font-size:14px;margin-top:12px;max-width:320px;opacity:.8">Verified wedding vendors, real price bands, and exclusive offers — so Indian couples can plan without getting ripped off.</p>
+        <div class="logo" style="color:#fff"><span class="dot"></span> venue.com</div>
+        <p style="font-size:14px;margin-top:12px;max-width:320px;opacity:.8">Plan every celebration detail, from venues to the finishing touches.</p>
       </div>
-      <div><h5>Explore</h5><a href="#/search?cat=venue">Venues</a><a href="#/search?cat=catering">Catering</a><a href="#/search?cat=decor">Decor</a><a href="#/search?cat=photo">Photography</a></div>
-      <div><h5>For Vendors</h5><a href="#/list">List your business</a><a href="#/list">Run an offer</a><a href="#/admin">Leads dashboard</a></div>
-      <div><h5>Company</h5><a href="#/">About</a><a href="#/">Trust &amp; Safety</a><a href="#/">Contact</a></div>
+      <div><h5>Explore</h5><a href="#/search?cat=venue">Venues</a><a href="#/search?cat=decor">Decor &amp; flowers</a><a href="#/search?cat=jewellery">Jewellery</a><a href="#/search?cat=clothing">Wedding clothing</a></div>
+      <div><h5>Plan</h5><a href="#/planner">Wedding checklist</a><a href="#/saved">Saved examples</a><a href="#/search">Browse categories</a></div>
+      <div><h5>For Vendors</h5><a href="#/list">Apply to list</a><a href="#/admin">Admin access</a></div>
     </div>
     <div class="bottom">
-      <span>© 2026 ShaadiSetu. Demo build.</span>
-      <span>Made for Indian weddings 🇮🇳</span>
+      <span>© 2026 venue.com. Demonstration build.</span>
+      <span>Sample listings are illustrative, not real businesses.</span>
     </div>
   </div>
 </footer>
 
-<div class="overlay" id="overlay"><div class="modal" id="modal"></div></div>
-<div id="toast"></div>
+<div class="overlay" id="overlay"><div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Planning inquiry form"></div></div>
+<div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
 <script>
 /* ============================================================
    DATA
    ============================================================ */
 const CATEGORIES = [
-  {id:'venue',    name:'Venues',              icon:'🏛️'},
-  {id:'catering', name:'Catering',            icon:'🍛'},
-  {id:'decor',    name:'Decor & Mandap',      icon:'🌺'},
-  {id:'lighting', name:'Lighting',            icon:'✨'},
-  {id:'fireworks',name:'Fireworks & Effects', icon:'🎆'},
-  {id:'photo',    name:'Photography',         icon:'📸'},
-  {id:'makeup',   name:'Makeup',              icon:'💄'},
-  {id:'music',    name:'DJ & Dhol',           icon:'🥁'},
-  {id:'mehendi',  name:'Mehendi',             icon:'🌿'},
-  {id:'pandit',   name:'Pandit Ji',           icon:'🪔'}
+  {id:'venue',name:'Venues',icon:'V'},
+  {id:'catering',name:'Catering',icon:'C'},
+  {id:'decor',name:'Decor & flowers',icon:'D'},
+  {id:'photo',name:'Photography & video',icon:'P'},
+  {id:'jewellery',name:'Jewellery',icon:'J'},
+  {id:'crockery',name:'Crockery & tableware',icon:'T'},
+  {id:'clothing',name:'Wedding clothing',icon:'W'},
+  {id:'footwear',name:'Footwear',icon:'F'},
+  {id:'makeup',name:'Beauty & makeup',icon:'B'},
+  {id:'lighting',name:'Lighting & sound',icon:'L'},
+  {id:'music',name:'Music & baraat',icon:'M'},
+  {id:'mehendi',name:'Mehendi',icon:'H'},
+  {id:'invitation',name:'Invitations & gifts',icon:'I'},
+  {id:'transport',name:'Transport',icon:'R'},
+  {id:'accommodation',name:'Guest stays',icon:'G'},
+  {id:'rental',name:'Furniture & rentals',icon:'F'},
+  {id:'cake',name:'Cakes & mithai',icon:'K'},
+  {id:'pandit',name:'Ceremony services',icon:'S'},
+  {id:'other',name:'Wedding essentials',icon:'+'}
 ];
-const CITIES = ['Delhi NCR','Jaipur','Mumbai'];
+const CITIES = ['all','Asansol','Burnpur','Raniganj','Durgapur','Kulti','Barakar'];
+const AREAS = ['all','Asansol (sample)','Ushagram (sample)','Hutton Road (sample)','Kalyanpur Housing (sample)','Burnpur (sample)','Raniganj (sample)','Durgapur (sample)','Kulti (sample)','Barakar (sample)'];
 const BANDS = [
-  {id:'under5', label:'Under ₹5 L'},
-  {id:'5-10',   label:'₹5–10 L'},
-  {id:'10-20',  label:'₹10–20 L'},
-  {id:'20plus', label:'₹20 L+'}
+  {id:'under5',label:'Under INR 50k'},
+  {id:'5-10',label:'INR 50k-2L'},
+  {id:'10-20',label:'INR 2-5L'},
+  {id:'20plus',label:'INR 5L+'}
 ];
-
 const VENDORS = [
-  {id:'v1', name:'The Grand Ambience Lawns', cat:'venue', city:'Delhi NCR', area:'Chattarpur',
-   band:'10-20', priceText:'₹8–15 L for 500 guests', capacity:500, rating:4.6, reviewCount:38,
-   verified:true, featured:true, responseTime:'2 hrs',
-   services:['Lawns + banquet hall','In-house catering allowed','Valet parking (200 cars)','Bridal suite & green room','Generator backup','Outside decor permitted'],
-   about:'A 3-acre lawn property in Chattarpur with two banquet halls and a dedicated baraat entry. Popular for winter weddings between November and February.',
-   offers:[{title:'10% off on December dates', detail:'Valid on confirmed bookings made before 30 Nov 2026. Non-refundable advance.', expires:'2026-11-30'}]},
-
-  {id:'v2', name:'Rosewood Banquet & Convention', cat:'venue', city:'Delhi NCR', area:'Sector 29, Gurugram',
-   band:'5-10', priceText:'₹5–9 L for 350 guests', capacity:350, rating:4.4, reviewCount:52,
-   verified:true, featured:true, responseTime:'4 hrs',
-   services:['Indoor AC banquet','350 guest capacity','In-house catering','DJ & sound system','Ample parking','Rooms for 20 guests'],
-   about:'A centrally located banquet in Gurugram with a pillar-less hall, ideal for receptions and sangeet nights.',
-   offers:[{title:'Complimentary fireworks with catering booking', detail:'Minimum 300 plates. Subject to local permissions.', expires:'2026-12-31'}]},
-
-  {id:'v3', name:'Heritage Haveli Gardens', cat:'venue', city:'Jaipur', area:'Amer Road',
-   band:'20plus', priceText:'₹12–25 L for 700 guests', capacity:700, rating:4.8, reviewCount:26,
-   verified:true, featured:false, responseTime:'6 hrs',
-   services:['Heritage haveli + garden','Destination wedding packages','Guest accommodation (40 rooms)','In-house catering','Elephant & vintage car entry','Event coordination'],
-   about:'A restored 19th-century haveli with a 2-acre garden, a favourite for destination weddings in Jaipur.',
-   offers:[]},
-
-  {id:'v13', name:'The Palm Courtyard', cat:'venue', city:'Delhi NCR', area:'Vasant Kunj',
-   band:'5-10', priceText:'₹6–11 L for 300 guests', capacity:300, rating:4.5, reviewCount:19,
-   verified:true, featured:false, responseTime:'3 hrs',
-   services:['Courtyard + indoor hall','Poolside mehendi setup','In-house catering','Bridal room','Sound & lighting included'],
-   about:'An intimate courtyard venue in South Delhi, well suited for 200–300 guest weddings and mehendi functions.',
-   offers:[{title:'Free poolside mehendi setup', detail:'Worth ₹45,000. Applicable on venue bookings above ₹8 L.', expires:'2027-03-31'}]},
-
-  {id:'v4', name:'Annapurna Caterers', cat:'catering', city:'Delhi NCR', area:'Karol Bagh',
-   band:'5-10', priceText:'₹850–1,400 per plate', capacity:800, rating:4.7, reviewCount:94,
-   verified:true, featured:true, responseTime:'1 hr',
-   services:['North Indian & Mughlai','Live chaat & tandoor counters','Jain & satvik menus','Chafing dishes & crockery','Uniformed service staff','Food tasting session'],
-   about:'A 22-year-old catering house in Karol Bagh serving 700+ plate weddings with live counters and satvik options.',
-   offers:[{title:'Free live chaat counter', detail:'On orders above 400 plates.', expires:'2027-01-31'}]},
-
-  {id:'v14', name:'Spice Route Catering Co.', cat:'catering', city:'Jaipur', area:'Mansarovar',
-   band:'10-20', priceText:'₹1,100–1,900 per plate', capacity:1200, rating:4.5, reviewCount:41,
-   verified:true, featured:false, responseTime:'5 hrs',
-   services:['Rajasthani thali & Mughlai','South Indian counter','Dessert & mithai bar','Imported crockery','Live grill counters','Bulk event staffing'],
-   about:'Jaipur-based caterer specialising in Rajasthani traditional spreads alongside pan-Indian menus for destination weddings.',
-   offers:[]},
-
-  {id:'v5', name:'Marigold Décor Studio', cat:'decor', city:'Jaipur', area:'Vaishali Nagar',
-   band:'under5', priceText:'₹1.2–4 L per event', capacity:0, rating:4.8, reviewCount:33,
-   verified:true, featured:true, responseTime:'3 hrs',
-   services:['Mandap design','Floral & marigold theming','Stage & entrance decor','Haldi & mehendi setups','Rental furniture','On-site setup crew'],
-   about:'Boutique decor studio known for marigold-heavy traditional setups and pastel floral themes.',
-   offers:[{title:'15% off on haldi & mehendi decor', detail:'Weekday bookings only. Minimum order ₹1 L.', expires:'2026-12-15'}]},
-
-  {id:'v6', name:'Roshni Lights & Effects', cat:'lighting', city:'Delhi NCR', area:'Rohini',
-   band:'under5', priceText:'₹40,000–1.5 L per event', capacity:0, rating:4.3, reviewCount:22,
-   verified:true, featured:false, responseTime:'2 hrs',
-   services:['Fairy & string lighting','Architectural uplighting','Stage wash & spotlights','Cold pyro integration','Generator & cabling','Setup + dismantle crew'],
-   about:'Event lighting specialists handling everything from simple fairy-light mandaps to full architectural lighting.',
-   offers:[]},
-
-  {id:'v7', name:'SkySpark Pyro & FX', cat:'fireworks', city:'Delhi NCR', area:'Sohna Road, Gurugram',
-   band:'under5', priceText:'₹25,000–1 L per show', capacity:0, rating:4.6, reviewCount:17,
-   verified:true, featured:true, responseTime:'4 hrs',
-   services:['Cold pyrotechnics','Sparkler fountains','Confetti & smoke effects','Entry flame effects','Licensed operators','Safety clearance handled'],
-   about:'Licensed cold-pyro and special-effects vendor for baraat entries, first dances and vidaai moments.',
-   offers:[{title:'Free confetti blast with every show', detail:'One complimentary effect on bookings above ₹40,000.', expires:'2027-02-28'}]},
-
-  {id:'v8', name:'Framewala Films', cat:'photo', city:'Delhi NCR', area:'Hauz Khas',
-   band:'5-10', priceText:'₹1.5–5 L per wedding', capacity:0, rating:4.9, reviewCount:61,
-   verified:true, featured:true, responseTime:'1 hr',
-   services:['Candid + traditional photography','Cinematic teaser film','Drone coverage','Same-day edit','Pre-wedding shoot','Two photographers + 2 cinematographers'],
-   about:'A 12-member photography and film team covering 60+ weddings a year across North India.',
-   offers:[{title:'Free pre-wedding shoot', detail:'2-hour shoot with 20 edited photos on full-wedding bookings.', expires:'2027-01-15'}]},
-
-  {id:'v15', name:'Lens & Light Studios', cat:'photo', city:'Mumbai', area:'Bandra West',
-   band:'10-20', priceText:'₹3–8 L per wedding', capacity:0, rating:4.7, reviewCount:29,
-   verified:true, featured:false, responseTime:'5 hrs',
-   services:['Documentary-style coverage','Cinematic films','Drone & gimbal','Photo booth','Album design','Destination travel included'],
-   about:'Mumbai-based documentary wedding studio with a strong editorial style, covering destination weddings across India.',
-   offers:[]},
-
-  {id:'v9', name:'Glam by Aanchal', cat:'makeup', city:'Jaipur', area:'Malviya Nagar',
-   band:'under5', priceText:'₹15,000–60,000 per look', capacity:0, rating:4.8, reviewCount:47,
-   verified:true, featured:false, responseTime:'2 hrs',
-   services:['Bridal HD & airbrush makeup','Trial session included','Hair styling','Family & bridesmaid makeup','Draping (lehenga/saree)','On-location service'],
-   about:'Freelance bridal artist with 8 years of experience in HD and airbrush bridal looks, serving Jaipur and nearby cities.',
-   offers:[{title:'Free bridal trial', detail:'60-minute trial session on booking confirmation.', expires:'2027-03-31'}]},
-
-  {id:'v10', name:'Dhol Baaje Entertainment', cat:'music', city:'Delhi NCR', area:'Pitampura',
-   band:'under5', priceText:'₹20,000–80,000 per event', capacity:0, rating:4.4, reviewCount:35,
-   verified:true, featured:false, responseTime:'3 hrs',
-   services:['Dhol players (2–6)','DJ with sound system','Live band options','Baraat coordination','Anchor & MC','Lighting add-on'],
-   about:'Baraat specialists with dhol teams, DJs and anchors for weddings across Delhi NCR.',
-   offers:[]},
-
-  {id:'v11', name:'Henna House by Ritu', cat:'mehendi', city:'Delhi NCR', area:'Lajpat Nagar',
-   band:'under5', priceText:'₹8,000–35,000 per event', capacity:0, rating:4.7, reviewCount:53,
-   verified:true, featured:false, responseTime:'1 hr',
-   services:['Bridal mehendi (full hands + feet)','Team for guest mehendi','Arabic & Rajasthani designs','Organic henna cones','On-location service','Family package pricing'],
-   about:'A team of 6 mehendi artists handling bridal and guest mehendi for 100–300 guest functions.',
-   offers:[{title:'₹2,000 off on bridal package', detail:'On bookings confirmed 30 days in advance.', expires:'2026-12-31'}]},
-
-  {id:'v12', name:'Pandit Shastri Ji', cat:'pandit', city:'Delhi NCR', area:'Vasant Kunj',
-   band:'under5', priceText:'₹11,000–31,000 per ceremony', capacity:0, rating:4.9, reviewCount:71,
-   verified:true, featured:false, responseTime:'30 min',
-   services:['Wedding & vivah sanskar','Engagement & roka','Griha pravesh','Hindi / Sanskrit / English explanation','Samagri arrangement','Muhurat consultation'],
-   about:'Experienced pandit ji conducting weddings in Hindi and Sanskrit, with clear explanations for NRI and inter-community couples.',
-   offers:[]}
-];
-
-const REVIEW_POOL = [
-  {n:'Priya S.', r:5, t:'Extremely responsive and professional. They handled our 400-guest wedding without a single hiccup.'},
-  {n:'Rahul M.', r:4, t:'Good quality and fair pricing. The team was punctual and adjusted to our last-minute changes.'},
-  {n:'Ananya K.', r:5, t:'The price band shown on the site was accurate — no hidden charges at all. Highly recommend.'},
-  {n:'Vikram T.', r:5, t:'Our families were impressed. Coordination with the other vendors was smooth throughout.'},
-  {n:'Sneha R.', r:4, t:'Solid work overall. Slight delay in setup, but they made up for it on the day.'},
-  {n:'Arjun P.', r:5, t:'Booked them through an offer listed here and saved significantly. Genuine offer, no tricks.'}
+  {id:'demo-venue-asansol',name:'Example venue for a close-knit celebration',cat:'venue',city:'Asansol',area:'Ushagram (sample)',band:'10-20',priceText:'Example budget: INR 2-5L (illustrative)',capacity:150,services:['Indoor gathering layout','Seating plan ideas','Ceremony and reception flow','Accessibility checklist'],about:'A sample venue profile to demonstrate how capacity, facilities, and budget information could appear after a real business is onboarded.'},
+  {id:'demo-venue-burnpur',name:'Example garden celebration space',cat:'venue',city:'Burnpur',area:'Burnpur (sample)',band:'10-20',priceText:'Example budget: INR 2-5L (illustrative)',capacity:250,services:['Outdoor event layout','Rain-plan checklist','Guest arrival flow','Power and lighting checklist'],about:'Illustrative venue content only. Confirm the venue, availability, facilities, and pricing directly with a real provider.'},
+  {id:'demo-venue-durgapur',name:'Example large wedding venue',cat:'venue',city:'Durgapur',area:'Durgapur (sample)',band:'20plus',priceText:'Example budget: INR 5L+ (illustrative)',capacity:600,services:['Large guest-flow plan','Stage and dining layout','Parking checklist','Vendor coordination checklist'],about:'An example listing for larger celebrations. This is not a real business or an available venue.'},
+  {id:'demo-catering-asansol',name:'Example wedding menu and catering',cat:'catering',city:'Asansol',area:'Asansol (sample)',band:'5-10',priceText:'Example budget: INR 50k-2L (illustrative)',capacity:500,services:['Menu planning worksheet','Vegetarian and non-vegetarian menu ideas','Serving-station checklist','Dietary requirement tracker'],about:'Sample catering details for planning only; no caterer is represented or contacted.'},
+  {id:'demo-decor-asansol',name:'Example floral and mandap styling',cat:'decor',city:'Asansol',area:'Asansol (sample)',band:'10-20',priceText:'Example budget: INR 2-5L (illustrative)',services:['Mandap inspiration','Floral colour palette','Stage backdrop ideas','Setup timeline checklist'],about:'A visual and planning example for decor. It does not represent a local decorator.'},
+  {id:'demo-photo-raniganj',name:'Example wedding photo and film coverage',cat:'photo',city:'Raniganj',area:'Raniganj (sample)',band:'5-10',priceText:'Example budget: INR 50k-2L (illustrative)',services:['Shot-list planner','Ceremony moments checklist','Family portrait grouping','Delivery questions for providers'],about:'Use this sample profile to compare photography needs; no photographer or portfolio is represented.'},
+  {id:'demo-jewellery-asansol',name:'Example bridal jewellery checklist',cat:'jewellery',city:'Asansol',area:'Hutton Road (sample)',band:'10-20',priceText:'Example budget: INR 2-5L (illustrative)',services:['Bridal set planning','Family jewellery checklist','Rental-versus-purchase notes','Care and insurance questions'],about:'A sample shopping category for bridal jewellery and accessories. No shop, stock, or price is being advertised.'},
+  {id:'demo-crockery-asansol',name:'Example crockery and tableware hire',cat:'crockery',city:'Asansol',area:'Asansol (sample)',band:'under5',priceText:'Example budget: Under INR 50k (illustrative)',services:['Guest-count calculator','Place-setting checklist','Serving ware planner','Delivery and breakage questions'],about:'Example tableware planning information only; availability and rates are not real.'},
+  {id:'demo-clothing-durgapur',name:'Example wedding clothing and tailoring',cat:'clothing',city:'Durgapur',area:'Durgapur (sample)',band:'10-20',priceText:'Example budget: INR 2-5L (illustrative)',services:['Wedding outfit checklist','Alteration timeline','Family attire planner','Fabric and fitting questions'],about:'Sample clothing category for wedding outfits, tailoring, and family attire planning.'},
+  {id:'demo-footwear-asansol',name:'Example wedding footwear and accessories',cat:'footwear',city:'Asansol',area:'Kalyanpur Housing (sample)',band:'under5',priceText:'Example budget: Under INR 50k (illustrative)',services:['Bridal footwear checklist','Comfort and sizing notes','Matching accessories','Return-policy questions'],about:'An illustrative essentials category. No retailer or current inventory is represented.'},
+  {id:'demo-makeup-burnpur',name:'Example bridal beauty preparation',cat:'makeup',city:'Burnpur',area:'Burnpur (sample)',band:'5-10',priceText:'Example budget: INR 50k-2L (illustrative)',services:['Trial appointment checklist','Skin and hair timeline','Event-day schedule','Products and allergy notes'],about:'Example beauty planning details; no makeup artist is verified or represented.'},
+  {id:'demo-lighting-durgapur',name:'Example lighting and sound plan',cat:'lighting',city:'Durgapur',area:'Durgapur (sample)',band:'5-10',priceText:'Example budget: INR 50k-2L (illustrative)',services:['Stage lighting checklist','Sound coverage plan','Power backup questions','Setup and sound-check timeline'],about:'A sample technical planning category, not a local service provider.'},
+  {id:'demo-music-raniganj',name:'Example music and baraat planning',cat:'music',city:'Raniganj',area:'Raniganj (sample)',band:'under5',priceText:'Example budget: Under INR 50k (illustrative)',services:['Music preference list','Baraat route checklist','Sound-level questions','Event run-of-show'],about:'Example music planning content. Confirm permissions and providers independently.'},
+  {id:'demo-mehendi-kulti',name:'Example mehendi event planning',cat:'mehendi',city:'Kulti',area:'Kulti (sample)',band:'under5',priceText:'Example budget: Under INR 50k (illustrative)',services:['Artist count planner','Guest appointment schedule','Design references','Skin-sensitivity reminders'],about:'An example mehendi planning profile, not an actual artist or studio.'},
+  {id:'demo-invitation-kulti',name:'Example invitations and wedding favours',cat:'invitation',city:'Kulti',area:'Kulti (sample)',band:'under5',priceText:'Example budget: Under INR 50k (illustrative)',services:['Guest list workflow','Invitation wording prompts','Print and delivery timeline','Favour quantity planner'],about:'Example stationery and gifting content only; no products are for sale.'},
+  {id:'demo-transport-barakar',name:'Example guest transport coordination',cat:'transport',city:'Barakar',area:'Barakar (sample)',band:'under5',priceText:'Example budget: Under INR 50k (illustrative)',services:['Guest pickup planner','Vehicle count worksheet','Pickup-point schedule','Accessibility questions'],about:'A sample transport-planning category. It does not represent a transport operator.'},
+  {id:'demo-stays-durgapur',name:'Example guest accommodation planner',cat:'accommodation',city:'Durgapur',area:'Durgapur (sample)',band:'10-20',priceText:'Example budget: INR 2-5L (illustrative)',services:['Rooming-list template','Check-in schedule','Nearby stay comparison','Guest communication checklist'],about:'Example accommodation planning only, with no hotel availability or booking service.'},
+  {id:'demo-rentals-barakar',name:'Example furniture and event rentals',cat:'rental',city:'Barakar',area:'Barakar (sample)',band:'under5',priceText:'Example budget: Under INR 50k (illustrative)',services:['Furniture quantity planner','Stage seating checklist','Delivery and setup timeline','Return-condition questions'],about:'An illustrative rentals category for furniture and event essentials.'},
+  {id:'demo-cake-asansol',name:'Example wedding cake and mithai planning',cat:'cake',city:'Asansol',area:'Asansol (sample)',band:'under5',priceText:'Example budget: Under INR 50k (illustrative)',services:['Serving-size calculator','Flavour and dietary notes','Packaging checklist','Delivery timing questions'],about:'Sample cake and sweets planning only; no bakery or menu is represented.'},
+  {id:'demo-ceremony-raniganj',name:'Example ceremony and ritual checklist',cat:'pandit',city:'Raniganj',area:'Raniganj (sample)',band:'under5',priceText:'Example budget: Under INR 50k (illustrative)',services:['Ceremony sequence planner','Family tradition notes','Materials checklist','Questions to ask a celebrant'],about:'A sample ceremony-planning resource, not a named or verified priest.'},
+  {id:'demo-essentials-asansol',name:'Example wedding essentials checklist',cat:'other',city:'Asansol',area:'Asansol (sample)',band:'under5',priceText:'Example budget: Under INR 50k (illustrative)',services:['Guest welcome supplies','Safety and first-aid kit','Waste and cleanup plan','Last-minute essentials tracker'],about:'An example catch-all checklist for practical wedding-day essentials.'}
 ];
 
 /* ============================================================
    HELPERS
    ============================================================ */
 const $ = s => document.querySelector(s);
+const SUPABASE_URL = 'https://nbfimcvanlqxncvgmbpp.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_WQYNg2O3QNIYFYmdtsA8PQ_dWuYSYLk';
+const SUBMISSION_TABLES = new Set(['wedding_inquiries','vendor_applications']);
+const ADMIN_DATA_TABLES = new Set(['wedding_inquiries','vendor_applications']);
+let adminSession = null;
+let adminNotice = '';
 const catOf = id => CATEGORIES.find(c => c.id === id) || {name:id, icon:'✦'};
 const vendorById = id => VENDORS.find(v => v.id === id);
 const bandLabel = id => (BANDS.find(b => b.id === id) || {}).label || '';
 
-function reviewsFor(v){
-  const i = parseInt(v.id.replace(/\D/g,'')) || 1;
-  return [REVIEW_POOL[i % REVIEW_POOL.length], REVIEW_POOL[(i+2) % REVIEW_POOL.length], REVIEW_POOL[(i+4) % REVIEW_POOL.length]];
+function supabaseHeaders(accessToken=SUPABASE_PUBLISHABLE_KEY){
+  return {apikey:SUPABASE_PUBLISHABLE_KEY,Authorization:`Bearer ${accessToken}`};
 }
-function stars(r){ return '★'.repeat(Math.round(r)) + '☆'.repeat(5 - Math.round(r)); }
-function imgFor(v){ return 'https://picsum.photos/seed/shaadisetu-' + v.id + '/900/600'; }
+async function sendSupabaseSubmission(table, record){
+  if(!SUBMISSION_TABLES.has(table)) throw new Error('Unsupported submission type.');
+  const response = await fetch(`${SUPABASE_URL}/rest/v1/${table}`, {
+    method:'POST',
+    headers:{
+      ...supabaseHeaders(),
+      'Content-Type':'application/json',
+      Prefer:'return=minimal'
+    },
+    body:JSON.stringify(record)
+  });
+  if(response.ok) return;
+  const details = await response.text();
+  console.error('Supabase submission rejected with HTTP status', response.status);
+  if(response.status===404 && details.includes('PGRST205')){
+    throw new Error('Supabase tables are not set up yet. Run supabase/migrations/20261204210000_marketplace_submissions.sql in the Supabase SQL Editor.');
+  }
+  if(response.status===401 || response.status===403){
+    throw new Error('Supabase rejected this submission. Check the project key and database policies.');
+  }
+  throw new Error('Your submission was not saved. Please try again.');
+}
+function submissionErrorMessage(error){
+  if(error instanceof TypeError) return 'Could not reach Supabase. Check your internet connection and try again.';
+  return error instanceof Error ? error.message : 'Your submission was not saved. Please try again.';
+}
+
+const IMAGE_BY_CATEGORY = {
+  venue:'photo-1519167758481-83f550bb49b3',
+  catering:'photo-1555244162-803834f70033',
+  decor:'photo-1519741497674-611481863552',
+  photo:'photo-1515934751635-c81c6bc9a2d8',
+  jewellery:'photo-1617038220319-276d3cfab638',
+  crockery:'photo-1498654896293-37aacf113fd9',
+  clothing:'photo-1606800052052-a08af7148866',
+  footwear:'photo-1543163521-1bf539c55dd2',
+  makeup:'photo-1522335789203-aabd1fc54bc9',
+  lighting:'photo-1492684223066-81342ee5ff30',
+  music:'photo-1492684223066-81342ee5ff30',
+  mehendi:'photo-1519741497674-611481863552',
+  invitation:'photo-1523438885200-e635ba2c371e',
+  transport:'photo-1492144534655-ae79c964c9d7',
+  accommodation:'photo-1611892440504-42a792e24d32',
+  rental:'photo-1492684223066-81342ee5ff30',
+  cake:'photo-1555244162-803834f70033',
+  pandit:'photo-1519741497674-611481863552',
+  other:'photo-1519741497674-611481863552'
+};
+function imgFor(v){
+  const photo = IMAGE_BY_CATEGORY[v.cat] || IMAGE_BY_CATEGORY.other;
+  return 'https://images.unsplash.com/' + photo + '?auto=format&fit=crop&w=900&q=80';
+}
 
 function toast(msg){
   const t = $('#toast');
@@ -378,25 +407,44 @@ function toast(msg){
   t._t = setTimeout(() => t.classList.remove('show'), 3200);
 }
 
-function getLeads(){ try { return JSON.parse(localStorage.getItem('ss_leads') || '[]'); } catch(e){ return []; } }
-function saveLead(lead){ const l = getLeads(); l.unshift(lead); localStorage.setItem('ss_leads', JSON.stringify(l)); }
-
+function readLocal(key, fallback){
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : fallback;
+  } catch(error) {
+    console.error('Could not read browser demo data:', error);
+    return fallback;
+  }
+}
+function writeLocal(key, value){
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+    return true;
+  } catch(error) {
+    console.error('Could not save browser demo data:', error);
+    toast('Browser storage is unavailable. This change was not saved.');
+    return false;
+  }
+}
 function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
 /* ============================================================
    SEARCH STATE
    ============================================================ */
 const state = {
-  city: 'Delhi NCR',
+  city: 'all',
+  area: 'all',
   cat: 'all',
   band: 'all',
   guests: '',
   q: ''
 };
+let modalReturnFocus = null;
 
 function filterVendors(){
   return VENDORS.filter(v => {
     if (state.city !== 'all' && v.city !== state.city) return false;
+    if (state.area !== 'all' && v.area !== state.area) return false;
     if (state.cat !== 'all' && v.cat !== state.cat) return false;
     if (state.band !== 'all' && v.band !== state.band) return false;
     if (state.guests && v.capacity && v.capacity < parseInt(state.guests)) return false;
@@ -411,555 +459,466 @@ function filterVendors(){
 /* ============================================================
    COMPONENTS
    ============================================================ */
+const PLANNER_TASKS = [
+  {id:'date',label:'Choose a date and shortlist backup dates'},
+  {id:'guest-list',label:'Draft a guest list and rough headcount'},
+  {id:'venue',label:'Compare venue layouts and guest capacity'},
+  {id:'budget',label:'Set a working budget and track priorities'},
+  {id:'food',label:'Plan the menu and dietary requirements'},
+  {id:'clothing',label:'Plan wedding outfits, fittings, and footwear'},
+  {id:'jewellery',label:'Organize jewellery and accessories'},
+  {id:'decor',label:'Collect decor, flowers, and lighting ideas'},
+  {id:'photo',label:'Make a photography and family-shot list'},
+  {id:'travel',label:'Arrange guest travel and accommodation'},
+  {id:'invites',label:'Prepare invitations and guest updates'},
+  {id:'essentials',label:'Pack ceremony and wedding-day essentials'}
+];
+
+function getSaved(){ const value = readLocal('venue_demo_saved', []); return Array.isArray(value) ? value : []; }
+function getPlan(){
+  const value = readLocal('venue_demo_plan',{checked:[]});
+  return value && typeof value === 'object' && !Array.isArray(value) ? value : {checked:[]};
+}
+function toggleFavorite(id, event){
+  if(event){ event.preventDefault(); event.stopPropagation(); }
+  const saved = getSaved();
+  const next = saved.includes(id) ? saved.filter(item => item !== id) : [...saved, id];
+  if(writeLocal('venue_demo_saved', next)) router();
+}
+function searchExamples(){
+  const input = $('#sQuery');
+  state.q = input ? input.value.trim() : '';
+  router();
+}
+function submitPlanner(e){
+  e.preventDefault();
+  const form = new FormData(e.target);
+  const plan = getPlan();
+  plan.eventDate = String(form.get('eventDate')||'');
+  plan.guests = String(form.get('guests')||'');
+  plan.budget = String(form.get('budget')||'').trim();
+  if(writeLocal('venue_demo_plan', plan)) toast('Your planning details are saved in this browser.');
+}
+function togglePlanItem(id, checked){
+  const plan = getPlan();
+  const items = new Set(Array.isArray(plan.checked) ? plan.checked : []);
+  if(checked) items.add(id); else items.delete(id);
+  plan.checked = [...items];
+  if(!writeLocal('venue_demo_plan', plan)) return;
+  const completed = plan.checked.length;
+  const percent = Math.round(completed / PLANNER_TASKS.length * 100);
+  const bar = $('#planProgress');
+  if(bar) bar.style.width = percent + '%';
+  const count = $('#planProgressText');
+  if(count) count.textContent = completed + ' of ' + PLANNER_TASKS.length + ' complete';
+  const item = document.querySelector('[data-task="' + id + '"]');
+  if(item) item.classList.toggle('done', checked);
+}
+function clearPlan(){
+  if(!confirm('Clear your wedding checklist and planning details from this browser?')) return;
+  if(writeLocal('venue_demo_plan', {checked:[]})) router();
+}
+
 function vendorCard(v){
-  const c = catOf(v.cat);
-  const hasOffer = v.offers && v.offers.length;
+  const category = catOf(v.cat);
+  const saved = getSaved().includes(v.id);
   return `
-  <a class="card" href="#/vendor/${v.id}">
-    <div class="thumb">
-      <img src="${imgFor(v)}" alt="${esc(v.name)}" loading="lazy">
-      ${v.verified ? '<span class="badge">✓ Verified</span>' : ''}
-      ${hasOffer ? '<span class="badge off">🎁 Offer</span>' : ''}
-    </div>
-    <div class="body">
-      <div class="meta">${c.icon} ${c.name}</div>
-      <h4>${esc(v.name)}</h4>
-      <div class="meta">📍 ${esc(v.area)}, ${esc(v.city)}</div>
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <span class="rating">★ ${v.rating} (${v.reviewCount})</span>
-        <span class="meta">Replies in ${v.responseTime}</span>
+  <article class="card">
+    <a class="card-link" href="#/vendor/${encodeURIComponent(v.id)}" aria-label="View ${esc(v.name)}">
+      <div class="thumb">
+        <img src="${imgFor(v)}" alt="Illustrative wedding scene for ${esc(category.name)}" loading="lazy">
+        <span class="badge demo">Example</span>
       </div>
+    </a>
+    <div class="body">
+      <div class="meta"><span class="cat-mark">${esc(category.icon)}</span> ${esc(category.name)}</div>
+      <h4><a href="#/vendor/${encodeURIComponent(v.id)}">${esc(v.name)}</a></h4>
+      <div class="meta">${esc(v.area)}, ${esc(v.city)}</div>
+      <p class="sample-note">Illustrative sample · not a real business</p>
       <div class="price">${esc(v.priceText)}</div>
+      ${v.capacity ? `<div class="meta">Example capacity: ${v.capacity} guests</div>` : ''}
+      <button class="saved-btn ${saved?'active':''}" type="button" aria-pressed="${saved}" onclick="toggleFavorite('${esc(v.id)}',event)">${saved?'Saved':'Save example'}</button>
     </div>
-  </a>`;
+  </article>`;
 }
 
-function offerCards(list){
-  return list.map(o => `
-    <div class="offer-card">
-      <span class="offer-tag">Live offer</span>
-      <h4>${esc(o.title)}</h4>
-      <p>${esc(o.detail)}</p>
-      <div class="exp">Valid till ${new Date(o.expires).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}</div>
-    </div>`).join('');
-}
-
-/* ============================================================
-   ROUTES
-   ============================================================ */
 function renderHome(){
-  const cityVendors = VENDORS.filter(v => v.city === state.city);
-  const featured = (cityVendors.filter(v => v.featured).length ? cityVendors.filter(v => v.featured) : cityVendors).slice(0,6);
-  const allOffers = [];
-  VENDORS.filter(v => v.city === state.city).forEach(v => (v.offers||[]).forEach(o => allOffers.push(o)));
-  const offerCount = allOffers.length;
-  const verifiedCount = VENDORS.filter(v => v.verified).length;
-
+  const available = VENDORS.filter(v => (state.city === 'all' || v.city === state.city) && (state.area === 'all' || v.area === state.area));
+  const featured = available.slice(0,6);
   return `
   <div class="hero">
     <div class="wrap">
-      <span class="eyebrow">✓ ${verifiedCount} verified vendors · ${offerCount} live offers</span>
-      <h1>Plan your wedding with <em>real prices</em>, not phone calls.</h1>
-      <p class="sub">Compare verified venues, caterers, decorators and photographers — with price bands shown upfront and exclusive offers you can actually claim.</p>
-
+      <h1>Make room for the moments that <em>matter.</em></h1>
+      <p class="sub">Explore venues and wedding essentials around Asansol, then keep your ideas and checklist together in one place.</p>
+      <div class="disclaimer" style="margin-top:20px">Demo directory: every listing and budget below is an illustrative example, not a real business, quote, review, or verified provider. Local coverage is not yet confirmed.</div>
       <div class="searchbar">
-        <div class="field">
-          <label>What do you need</label>
-          <select id="hCat">
-            <option value="all">All categories</option>
-            ${CATEGORIES.map(c => `<option value="${c.id}" ${state.cat===c.id?'selected':''}>${c.icon} ${c.name}</option>`).join('')}
-          </select>
-        </div>
-        <div class="field">
-          <label>City</label>
-          <select id="hCity">
-            ${CITIES.map(c => `<option ${state.city===c?'selected':''}>${c}</option>`).join('')}
-          </select>
-        </div>
-        <div class="field">
-          <label>Budget</label>
-          <select id="hBand">
-            <option value="all">Any budget</option>
-            ${BANDS.map(b => `<option value="${b.id}" ${state.band===b.id?'selected':''}>${b.label}</option>`).join('')}
-          </select>
-        </div>
-        <button class="btn btn-primary" onclick="doHeroSearch()">Search vendors</button>
+        <div class="field"><label for="hCat">What are you planning?</label><select id="hCat"><option value="all">All categories</option>${CATEGORIES.map(c=>`<option value="${c.id}" ${state.cat===c.id?'selected':''}>${esc(c.name)}</option>`).join('')}</select></div>
+        <div class="field"><label for="hCity">City</label><select id="hCity">${CITIES.map(c=>`<option value="${c}" ${state.city===c?'selected':''}>${c==='all'?'All sample cities':esc(c)}</option>`).join('')}</select></div>
+        <div class="field"><label for="hArea">Sample neighbourhood</label><select id="hArea">${AREAS.map(a=>`<option value="${a}" ${state.area===a?'selected':''}>${a==='all'?'All sample areas':esc(a)}</option>`).join('')}</select></div>
+        <div class="field"><label for="hBand">Planning budget</label><select id="hBand"><option value="all">Any example band</option>${BANDS.map(b=>`<option value="${b.id}" ${state.band===b.id?'selected':''}>${esc(b.label)}</option>`).join('')}</select></div>
+        <button class="btn btn-primary" type="button" onclick="doHeroSearch()">Explore examples</button>
       </div>
-
-      <div class="trust-row">
-        <span>✅ Document-verified vendors</span>
-        <span>💰 Price bands shown upfront</span>
-        <span>📞 Your number stays private</span>
-      </div>
+      <div class="trust-row"><span>Save ideas on this device</span><span>Build a personal checklist</span><span>No account needed for this demo</span></div>
     </div>
   </div>
-
-  <section class="block">
-    <div class="wrap">
-      <div class="sec-head"><div><h2>Browse by category</h2><p>Everything you need for a wedding, in one place.</p></div></div>
-      <div class="cats">
-        ${CATEGORIES.map(c => `<button class="cat" onclick="pickCat('${c.id}')"><span class="ic">${c.icon}</span>${c.name}</button>`).join('')}
-      </div>
-    </div>
-  </section>
-
-  ${offerCount ? `
-  <section class="block" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><h2>This week's offers</h2><p>Limited-period deals listed directly by vendors.</p></div>
-        <a class="link-more" href="#/search">See all →</a>
-      </div>
-      <div class="offers">${offerCards(allOffers.slice(0,3))}</div>
-    </div>
-  </section>` : ''}
-
-  <section class="block" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><h2>Featured in ${esc(state.city)}</h2><p>Hand-picked, verified vendors with strong response times.</p></div>
-        <a class="link-more" href="#/search">See all →</a>
-      </div>
-      <div class="grid">${featured.map(vendorCard).join('')}</div>
-    </div>
-  </section>
-
-  <section class="block" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head"><div><h2>How ShaadiSetu works</h2></div></div>
-      <div class="steps">
-        <div class="step"><div class="num">1</div><h4>Search &amp; compare</h4><p>Filter by category, area, guest count and budget. See real price bands instead of "contact for price".</p></div>
-        <div class="step"><div class="num">2</div><h4>Request a written quote</h4><p>One form, sent to multiple vendors. Your phone number is shared only with vendors you pick.</p></div>
-        <div class="step"><div class="num">3</div><h4>Claim the offer &amp; book</h4><p>Lock in listed offers and get a written quote you can compare side by side before paying any advance.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" style="padding-top:0">
-    <div class="wrap">
-      <div class="cta-band">
-        <div>
-          <h3>Are you a wedding vendor?</h3>
-          <p>Get listed free for 6 months. Receive only phone-verified leads with event date, guest count and budget. Run offers that couples can claim.</p>
-        </div>
-        <a href="#/list" class="btn btn-gold">List your business free</a>
-      </div>
-    </div>
-  </section>`;
+  <section class="block"><div class="wrap">
+    <div class="sec-head"><div><h2>Start with what you need</h2><p>From the venue to the small details that make the day yours.</p></div><a class="link-more" href="#/search">Browse all</a></div>
+    <div class="cats">${CATEGORIES.map(c=>`<button class="cat" type="button" onclick="pickCat('${c.id}')"><span class="ic">${esc(c.icon)}</span>${esc(c.name)}</button>`).join('')}</div>
+  </div></section>
+  <section class="block" style="padding-top:0"><div class="wrap">
+    <div class="sec-head"><div><h2>${state.city==='all'?'Planning examples near Asansol':`Examples for ${esc(state.city)}`}</h2><p>Sample profiles show how venue and vendor information could be organized.</p></div><a class="link-more" href="#/search">See directory</a></div>
+    ${featured.length?`<div class="grid">${featured.map(vendorCard).join('')}</div>`:`<div class="empty"><h3>No sample listings in this area yet</h3><p>Choose another area or view all sample locations.</p></div>`}
+  </div></section>
+  <section class="block" style="padding-top:0"><div class="wrap">
+    <div class="cta-band"><div><h3>One place for your wedding to-dos</h3><p>Save inspiration, keep track of the essentials, and make the plan your own.</p></div><a href="#/planner" class="btn btn-gold">Open your checklist</a></div>
+  </div></section>
+  <section class="block" style="padding-top:0"><div class="wrap">
+    <div class="sec-head"><div><h2>For local wedding businesses</h2><p>Send your business details to venue.com for review; applications are not published automatically.</p></div><a href="#/list" class="btn btn-ghost">Apply to list</a></div>
+    <p class="disclaimer">Vendor applications are sent to venue.com for review and are not published automatically.</p>
+  </div></section>`;
 }
 
 function renderSearch(){
   const results = filterVendors();
-  return `
-  <div class="wrap" style="padding-top:26px">
-    <div class="searchbar" style="margin-top:0">
-      <div class="field">
-        <label>Category</label>
-        <select id="sCat" onchange="applyFilter('cat',this.value)">
-          <option value="all">All categories</option>
-          ${CATEGORIES.map(c => `<option value="${c.id}" ${state.cat===c.id?'selected':''}>${c.icon} ${c.name}</option>`).join('')}
-        </select>
-      </div>
-      <div class="field">
-        <label>City</label>
-        <select id="sCity" onchange="applyFilter('city',this.value)">
-          ${CITIES.map(c => `<option ${state.city===c?'selected':''}>${c}</option>`).join('')}
-        </select>
-      </div>
-      <div class="field">
-        <label>Budget</label>
-        <select id="sBand" onchange="applyFilter('band',this.value)">
-          <option value="all">Any budget</option>
-          ${BANDS.map(b => `<option value="${b.id}" ${state.band===b.id?'selected':''}>${b.label}</option>`).join('')}
-        </select>
-      </div>
-      <div class="field">
-        <label>Guests (min)</label>
-        <input id="sGuests" type="number" min="0" placeholder="e.g. 300" value="${state.guests}" onchange="applyFilter('guests',this.value)">
-      </div>
+  const locationName = state.area!=='all'?state.area:(state.city==='all'?'all sample cities':state.city);
+  return `<div class="wrap" style="padding-top:26px">
+    <div class="disclaimer">Illustrative planning directory only. Sample profiles, locations, and budget bands are not confirmed listings or live prices.</div>
+    <div class="search-tools">
+      <div class="field"><label for="sQuery">Search ideas</label><input id="sQuery" value="${esc(state.q)}" placeholder="Venue, decor, clothing..." onkeydown="if(event.key==='Enter')searchExamples()"></div>
+      <div class="field"><label for="sCat">Category</label><select id="sCat" onchange="applyFilter('cat',this.value)"><option value="all">All</option>${CATEGORIES.map(c=>`<option value="${c.id}" ${state.cat===c.id?'selected':''}>${esc(c.name)}</option>`).join('')}</select></div>
+      <div class="field"><label for="sCity">City</label><select id="sCity" onchange="applyFilter('city',this.value)">${CITIES.map(c=>`<option value="${c}" ${state.city===c?'selected':''}>${c==='all'?'All cities':esc(c)}</option>`).join('')}</select></div>
+      <div class="field"><label for="sArea">Sample neighbourhood</label><select id="sArea" onchange="applyFilter('area',this.value)">${AREAS.map(a=>`<option value="${a}" ${state.area===a?'selected':''}>${a==='all'?'All areas':esc(a)}</option>`).join('')}</select></div>
+      <div class="field"><label for="sBand">Example budget</label><select id="sBand" onchange="applyFilter('band',this.value)"><option value="all">Any band</option>${BANDS.map(b=>`<option value="${b.id}" ${state.band===b.id?'selected':''}>${esc(b.label)}</option>`).join('')}</select></div>
+      <button class="btn btn-primary btn-sm" type="button" onclick="searchExamples()">Search</button>
     </div>
-
-    <div class="sec-head" style="margin-top:28px">
-      <div>
-        <h2>${results.length} vendor${results.length===1?'':'s'} in ${esc(state.city)}</h2>
-        <p>${state.cat==='all' ? 'All categories' : catOf(state.cat).name} · ${state.band==='all' ? 'Any budget' : bandLabel(state.band)}</p>
-      </div>
-      <button class="btn btn-ghost btn-sm" onclick="resetFilters()">Reset filters</button>
-    </div>
-
-    ${results.length
-      ? `<div class="grid" style="padding-bottom:60px">${results.map(vendorCard).join('')}</div>`
-      : `<div class="empty"><h3>No vendors match these filters</h3><p>Try a different budget or remove the guest count.</p><br><button class="btn btn-primary" onclick="resetFilters()">Reset filters</button></div>`}
+    <div class="field" style="margin-top:10px;border:1px solid var(--line);background:#fff"><label for="sGuests">Minimum capacity (where supplied)</label><input id="sGuests" type="number" min="1" placeholder="Any guest count" value="${esc(state.guests)}" onchange="applyFilter('guests',this.value)"></div>
+    <div class="sec-head" style="margin-top:28px"><div><h2>${results.length} example${results.length===1?'':'s'} in ${esc(locationName)}</h2><p>${state.cat==='all'?'All categories':esc(catOf(state.cat).name)} · ${state.band==='all'?'Any sample budget':esc(bandLabel(state.band))}</p></div><button class="btn btn-ghost btn-sm" onclick="resetFilters()">Reset filters</button></div>
+    ${results.length?`<div class="grid" style="padding-bottom:60px">${results.map(vendorCard).join('')}</div>`:`<div class="empty"><h3>No examples match those filters</h3><p>Try another area, category, budget, or guest count.</p><br><button class="btn btn-primary" onclick="resetFilters()">Reset filters</button></div>`}
   </div>`;
 }
 
 function renderVendor(id){
-  const v = vendorById(id);
-  if (!v) return `<div class="wrap empty"><h3>Vendor not found</h3><a class="btn btn-primary" href="#/search" style="margin-top:16px">Back to search</a></div>`;
-  const c = catOf(v.cat);
-  const reviews = reviewsFor(v);
-
-  return `
-  <div class="wrap">
-    <div style="padding-top:16px;font-size:13.5px;color:var(--muted)">
-      <a href="#/">Home</a> › <a href="#/search">${esc(v.city)}</a> › ${c.name}
-    </div>
-
+  const v = vendorById(decodeURIComponent(id));
+  if(!v) return `<div class="wrap empty"><h3>Example not found</h3><a class="btn btn-primary" href="#/search" style="margin-top:16px">Back to examples</a></div>`;
+  const category = catOf(v.cat);
+  return `<div class="wrap">
+    <div style="padding-top:18px;font-size:13.5px;color:var(--muted)"><a href="#/">Home</a> / <a href="#/search">Examples</a> / ${esc(category.name)}</div>
     <div class="detail">
       <div>
-        <div class="hero-img"><img src="${imgFor(v)}" alt="${esc(v.name)}"></div>
-
+        <div class="hero-img"><img src="${imgFor(v)}" alt="Illustrative ${esc(category.name)} scene"></div>
         <h1>${esc(v.name)}</h1>
-        <div style="margin-top:10px">
-          ${v.verified ? '<span class="pill green">✓ Verified vendor</span>' : ''}
-          <span class="pill">${c.icon} ${c.name}</span>
-          <span class="pill">📍 ${esc(v.area)}, ${esc(v.city)}</span>
-          <span class="pill">★ ${v.rating} · ${v.reviewCount} reviews</span>
-          <span class="pill">⏱ Replies in ${v.responseTime}</span>
-        </div>
-
-        <div class="panel" style="margin-top:22px">
-          <h3>About</h3>
-          <p style="font-size:14.5px;color:#4a3f37">${esc(v.about)}</p>
-        </div>
-
-        <div class="panel" style="margin-top:18px">
-          <h3>What's included</h3>
-          <ul class="list">${v.services.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
-        </div>
-
-        ${(v.offers && v.offers.length) ? `
-        <div class="panel" style="margin-top:18px;border-color:var(--gold-soft);background:linear-gradient(135deg,#fffdf8,#fff)">
-          <h3>🎁 Live offers from this vendor</h3>
-          ${v.offers.map(o => `
-            <div style="padding:12px 0;border-bottom:1px dashed var(--line)">
-              <div style="font-weight:700;font-size:15px">${esc(o.title)}</div>
-              <div style="font-size:13.5px;color:var(--muted);margin-top:3px">${esc(o.detail)}</div>
-              <div style="font-size:12.5px;color:var(--maroon);font-weight:600;margin-top:6px">Valid till ${new Date(o.expires).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}</div>
-            </div>`).join('')}
-        </div>` : ''}
-
-        <div class="panel" style="margin-top:18px">
-          <h3>Verified reviews</h3>
-          ${reviews.map(r => `
-            <div class="review">
-              <div class="who">
-                <div class="avatar">${esc(r.n[0])}</div>
-                <div>
-                  <div style="font-weight:700;font-size:14px">${esc(r.n)}</div>
-                  <div style="font-size:12px;color:var(--gold);letter-spacing:1px">${stars(r.r)}</div>
-                </div>
-              </div>
-              <p style="font-size:14px;color:#4a3f37">${esc(r.t)}</p>
-            </div>`).join('')}
-          <p style="font-size:12.5px;color:var(--muted);margin-top:14px">Reviews are collected only from clients with a confirmed booking reference.</p>
-        </div>
+        <div style="margin-top:10px"><span class="pill">Example listing</span><span class="pill">${esc(category.name)}</span><span class="pill">${esc(v.area)}, ${esc(v.city)}</span></div>
+        <div class="disclaimer" style="margin-top:16px">This is fictional demo content, not a real business. The location, service, budget, and availability are illustrative and have not been verified.</div>
+        <div class="panel" style="margin-top:20px"><h3>About this example</h3><p style="font-size:14.5px;color:#4a3f37">${esc(v.about)}</p></div>
+        <div class="panel" style="margin-top:18px"><h3>Planning checklist</h3><ul class="list">${v.services.map(item=>`<li>${esc(item)}</li>`).join('')}</ul></div>
       </div>
-
       <div class="sticky">
-        <div class="panel">
-          <h3 style="margin-bottom:6px">Pricing</h3>
-          <div style="font-size:20px;font-weight:700;color:var(--maroon);margin-bottom:14px">${esc(v.priceText)}</div>
-          ${v.capacity ? `<div class="kv"><span>Guest capacity</span><b>${v.capacity}</b></div>` : ''}
-          <div class="kv"><span>Budget band</span><b>${bandLabel(v.band)}</b></div>
-          <div class="kv"><span>Response time</span><b>${v.responseTime}</b></div>
-          <div class="kv"><span>Verification</span><b style="color:var(--green)">${v.verified?'Document verified':'Pending'}</b></div>
-
-          <button class="btn btn-primary btn-block" style="margin-top:18px" onclick="openQuote('${v.id}')">Request a written quote</button>
-          <p style="font-size:12px;color:var(--muted);margin-top:10px;text-align:center">Your phone number is shared only with this vendor.</p>
-        </div>
-
-        <div class="panel" style="margin-top:16px;background:#faf5ec;border-color:var(--gold-soft)">
-          <h3 style="font-size:16px">🛡️ ShaadiSetu Trust</h3>
-          <ul class="list" style="font-size:13.5px">
-            <li>Business documents verified</li>
-            <li>Price band confirmed by vendor</li>
-            <li>Offers must carry written terms</li>
-            <li>Report an issue from your quote email</li>
-          </ul>
+        <div class="panel"><h3 style="margin-bottom:6px">Illustrative budget</h3><div style="font-size:18px;font-weight:700;color:var(--maroon);margin-bottom:12px">${esc(v.priceText)}</div>${v.capacity?`<div class="kv"><span>Example capacity</span><b>${v.capacity} guests</b></div>`:''}<div class="kv"><span>Sample area</span><b>${esc(v.city)}</b></div>
+          <button class="btn btn-primary btn-block" style="margin-top:18px" onclick="openQuote('${esc(v.id)}')">Save a planning inquiry</button>
+          <button class="btn btn-ghost btn-block" style="margin-top:9px" onclick="toggleFavorite('${esc(v.id)}',event)">${getSaved().includes(v.id)?'Remove from saved':'Save this example'}</button>
+          <p style="font-size:12px;color:var(--muted);margin-top:10px;text-align:center">Saved in this browser only. Nothing is sent to a provider.</p>
         </div>
       </div>
+    </div>
+  </div>`;
+}
+
+function renderSaved(){
+  const saved = getSaved().map(vendorById).filter(Boolean);
+  return `<div class="wrap" style="padding-top:32px;padding-bottom:60px">
+    <div class="sec-head"><div><h1>Saved examples</h1><p>Your shortlist is stored in this browser.</p></div><a class="btn btn-ghost btn-sm" href="#/search">Browse examples</a></div>
+    <div class="disclaimer">Saved profiles are sample content only; they are not real providers or confirmed availability.</div>
+    ${saved.length?`<div class="grid" style="margin-top:20px">${saved.map(vendorCard).join('')}</div>`:`<div class="empty"><h3>Your shortlist is ready when you are</h3><p>Save example profiles as you explore categories.</p><br><a class="btn btn-primary" href="#/search">Browse examples</a></div>`}
+  </div>`;
+}
+
+function renderPlanner(){
+  const plan = getPlan();
+  const checked = new Set(Array.isArray(plan.checked) ? plan.checked : []);
+  const complete = checked.size;
+  const percent = Math.round(complete / PLANNER_TASKS.length * 100);
+  return `<div class="wrap" style="padding-top:32px;padding-bottom:60px">
+    <div class="sec-head"><div><h1>Your wedding plan</h1><p>A practical checklist for celebrations of any size.</p></div><button class="btn btn-ghost btn-sm" onclick="clearPlan()">Clear plan</button></div>
+    <div class="disclaimer">Your checklist and planning details are stored in this browser only. They are not synced to an account or backed up.</div>
+    <div class="planner-grid" style="margin-top:20px">
+      <div class="panel"><div style="display:flex;justify-content:space-between;gap:12px;margin-bottom:10px"><b>Planning progress</b><span id="planProgressText">${complete} of ${PLANNER_TASKS.length} complete</span></div><div class="progress-track"><span id="planProgress" style="width:${percent}%"></span></div>
+        <div class="checklist" style="margin-top:18px">${PLANNER_TASKS.map(task=>`<label class="check-item ${checked.has(task.id)?'done':''}" data-task="${task.id}"><input type="checkbox" ${checked.has(task.id)?'checked':''} onchange="togglePlanItem('${task.id}',this.checked)"><span>${esc(task.label)}</span></label>`).join('')}</div>
+      </div>
+      <div class="panel"><h3>Event details</h3><form onsubmit="submitPlanner(event)"><div class="form-grid">
+        <div class="full"><label class="lbl" for="planDate">Date (optional)</label><input class="inp" id="planDate" name="eventDate" type="date" value="${esc(plan.eventDate||'')}"></div>
+        <div><label class="lbl" for="planGuests">Estimated guests</label><input class="inp" id="planGuests" name="guests" type="number" min="1" value="${esc(plan.guests||'')}" placeholder="e.g. 120"></div>
+        <div><label class="lbl" for="planBudget">Working budget</label><input class="inp" id="planBudget" name="budget" value="${esc(plan.budget||'')}" placeholder="Optional"></div>
+        <div class="full"><button class="btn btn-primary btn-block" type="submit">Save event details</button></div>
+      </div></form><hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+      <h3>Useful next steps</h3><p style="font-size:14px;color:var(--muted)">Browse sample venues and wedding essentials, save ideas to your shortlist, and confirm all details directly with real providers.</p><a class="btn btn-ghost btn-block" href="#/search" style="margin-top:14px">Explore categories</a><a class="btn btn-ghost btn-block" href="#/saved" style="margin-top:9px">View saved examples</a></div>
     </div>
   </div>`;
 }
 
 function renderListBusiness(){
-  return `
-  <div class="wrap" style="padding:36px 16px 70px;max-width:760px">
-    <h1 style="font-size:clamp(26px,4vw,36px)">List your business on ShaadiSetu</h1>
-    <p style="color:var(--muted);margin-top:10px;font-size:15.5px">Free for the first 6 months. You only pay for verified leads later — no annual listing fee, no fake leads.</p>
-
-    <div class="panel" style="margin-top:24px">
-      <form id="listForm" onsubmit="submitVendor(event)">
-        <div class="form-grid">
-          <div class="full">
-            <label class="lbl">Business name *</label>
-            <input class="inp" name="name" required placeholder="e.g. Marigold Décor Studio">
-          </div>
-          <div>
-            <label class="lbl">Category *</label>
-            <select class="inp" name="cat" required>
-              <option value="">Select category</option>
-              ${CATEGORIES.map(c => `<option value="${c.id}">${c.name}</option>`).join('')}
-            </select>
-          </div>
-          <div>
-            <label class="lbl">City *</label>
-            <select class="inp" name="city" required>
-              ${CITIES.map(c => `<option>${c}</option>`).join('')}
-            </select>
-          </div>
-          <div>
-            <label class="lbl">Area / locality *</label>
-            <input class="inp" name="area" required placeholder="e.g. Vaishali Nagar">
-          </div>
-          <div>
-            <label class="lbl">Budget band *</label>
-            <select class="inp" name="band" required>
-              ${BANDS.map(b => `<option value="${b.id}">${b.label}</option>`).join('')}
-            </select>
-          </div>
-          <div class="full">
-            <label class="lbl">Price text shown to couples *</label>
-            <input class="inp" name="priceText" required placeholder="e.g. ₹1.2–4 L per event">
-          </div>
-          <div>
-            <label class="lbl">WhatsApp number *</label>
-            <input class="inp" name="phone" required inputmode="numeric" maxlength="10" placeholder="10-digit mobile">
-          </div>
-          <div>
-            <label class="lbl">Guest capacity (if venue/caterer)</label>
-            <input class="inp" name="capacity" type="number" min="0" placeholder="e.g. 400">
-          </div>
-          <div class="full">
-            <label class="lbl">Launch offer (optional)</label>
-            <input class="inp" name="offer" placeholder="e.g. 10% off on December dates">
-          </div>
-          <div class="full">
-            <label class="lbl">Offer terms</label>
-            <input class="inp" name="offerTerms" placeholder="e.g. Minimum 300 plates, valid till 31 Dec 2026">
-          </div>
-          <div class="full">
-            <label class="lbl">Short description</label>
-            <textarea class="inp" name="about" placeholder="Two lines about your business, experience and specialities."></textarea>
-          </div>
-          <div class="full">
-            <button class="btn btn-primary btn-block" type="submit">Submit for verification</button>
-            <p style="font-size:12.5px;color:var(--muted);margin-top:10px;text-align:center">Our team will call you within 24 hours to verify GST/business proof and photographs.</p>
-          </div>
-        </div>
-      </form>
-    </div>
+  return `<div class="wrap" style="padding:36px 16px 70px;max-width:760px">
+    <h1 style="font-size:clamp(28px,4vw,40px)">Apply to list your business</h1>
+    <p style="color:var(--muted);margin-top:10px">Send your business details to venue.com for review. Applications are not published automatically.</p>
+    <div class="disclaimer" style="margin-top:18px">Your contact details and application will be stored in Supabase for review. Do not include passwords, payment information, or other sensitive details.</div>
+    <div class="panel" style="margin-top:20px"><form id="listForm" onsubmit="submitVendor(event)"><div class="form-grid">
+      <div class="full"><label class="lbl" for="vendorName">Business name *</label><input class="inp" id="vendorName" name="name" required maxlength="100" placeholder="Your business name"></div>
+      <div class="full"><label class="lbl" for="vendorContact">Business email or phone *</label><input class="inp" id="vendorContact" name="contact" required maxlength="120" autocomplete="off" placeholder="How should venue.com contact you?"></div>
+      <div><label class="lbl" for="vendorCategory">Category *</label><select class="inp" id="vendorCategory" name="cat" required><option value="">Select category</option>${CATEGORIES.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('')}</select></div>
+      <div><label class="lbl" for="vendorArea">Service area *</label><select class="inp" id="vendorArea" name="city" required>${CITIES.filter(c=>c!=='all').map(c=>`<option>${esc(c)}</option>`).join('')}</select></div>
+      <div class="full"><label class="lbl" for="vendorLocality">Locality or coverage notes</label><input class="inp" id="vendorLocality" name="area" maxlength="120" placeholder="Optional; be specific about where you serve"></div>
+      <div><label class="lbl" for="vendorBand">Typical budget band</label><select class="inp" id="vendorBand" name="band">${BANDS.map(b=>`<option value="${b.id}">${esc(b.label)}</option>`).join('')}</select></div>
+      <div><label class="lbl" for="vendorPrice">Price information</label><input class="inp" id="vendorPrice" name="priceText" maxlength="120" placeholder="Optional"></div>
+      <div class="full"><label class="lbl" for="vendorAbout">Description</label><textarea class="inp" id="vendorAbout" name="about" maxlength="500" placeholder="What should couples know about your services?"></textarea></div>
+      <div class="full"><label style="display:flex;gap:9px;align-items:flex-start;font-size:13px;color:var(--muted)"><input type="checkbox" name="consent" required style="margin-top:3px"><span>I agree to submit these details to venue.com for application review. My listing will not be published without review.</span></label></div>
+      <div class="full"><button class="btn btn-primary btn-block" type="submit">Submit application</button></div>
+    </div></form></div>
   </div>`;
 }
 
 function renderAdmin(){
-  const leads = getLeads();
-  const subs = (() => { try { return JSON.parse(localStorage.getItem('ss_vendors') || '[]'); } catch(e){ return []; } })();
-
-  return `
-  <div class="wrap" style="padding:30px 16px 70px">
-    <div class="sec-head">
-      <div><h2>Leads dashboard</h2><p>Internal demo view · ${leads.length} quote request${leads.length===1?'':'s'} stored in this browser</p></div>
-      <div style="display:flex;gap:10px">
-        <button class="btn btn-ghost btn-sm" onclick="exportCSV()">Export CSV</button>
-        <button class="btn btn-ghost btn-sm" onclick="clearLeads()">Clear all</button>
-      </div>
+  if(!adminSession) return `<div class="wrap" style="padding:30px 16px 70px;max-width:620px">
+    <div class="panel"><h1>Admin sign in</h1><p style="margin-top:10px;color:var(--muted)">Only accounts added to the private admin allowlist can view submissions. Sign-in lasts until this page is refreshed or closed.</p>
+      <form onsubmit="adminLogin(event)" style="margin-top:20px"><div class="form-grid">
+        <div class="full"><label class="lbl" for="adminEmail">Email</label><input class="inp" id="adminEmail" name="email" type="email" required autocomplete="username"></div>
+        <div class="full"><label class="lbl" for="adminPassword">Password</label><input class="inp" id="adminPassword" name="password" type="password" required autocomplete="current-password"></div>
+        <div class="full"><p id="adminStatus" role="status" aria-live="polite" class="disclaimer" ${adminNotice?'':'hidden'}>${esc(adminNotice)}</p></div>
+        <div class="full"><button class="btn btn-primary btn-block" type="submit">Sign in</button></div>
+      </div></form>
     </div>
-
-    <div class="tablewrap">
-      <table>
-        <thead><tr><th>Received</th><th>Name</th><th>Phone</th><th>Vendor</th><th>Category</th><th>City</th><th>Event date</th><th>Guests</th><th>Budget</th><th>Message</th></tr></thead>
-        <tbody>
-          ${leads.length ? leads.map(l => `
-            <tr>
-              <td>${new Date(l.created).toLocaleString('en-IN',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})}</td>
-              <td><b>${esc(l.name)}</b></td>
-              <td>${esc(l.phone)}</td>
-              <td>${esc(l.vendorName)}</td>
-              <td>${esc(catOf(l.cat).name)}</td>
-              <td>${esc(l.city)}</td>
-              <td>${esc(l.eventDate||'—')}</td>
-              <td>${esc(l.guests||'—')}</td>
-              <td>${esc(l.budget||'—')}</td>
-              <td style="white-space:normal;max-width:260px">${esc(l.message||'—')}</td>
-            </tr>`).join('') : `<tr><td colspan="10" style="text-align:center;padding:40px;color:var(--muted)">No leads yet. Submit a quote request from any vendor page.</td></tr>`}
-        </tbody>
-      </table>
-    </div>
-
-    <div class="sec-head" style="margin-top:36px">
-      <div><h2>Vendor applications</h2><p>${subs.length} submitted from the "List your business" form</p></div>
-    </div>
-    <div class="tablewrap">
-      <table>
-        <thead><tr><th>Received</th><th>Business</th><th>Category</th><th>City</th><th>Area</th><th>Phone</th><th>Price</th><th>Offer</th></tr></thead>
-        <tbody>
-          ${subs.length ? subs.map(s => `
-            <tr>
-              <td>${new Date(s.created).toLocaleDateString('en-IN',{day:'2-digit',month:'short'})}</td>
-              <td><b>${esc(s.name)}</b></td>
-              <td>${esc(catOf(s.cat).name)}</td>
-              <td>${esc(s.city)}</td>
-              <td>${esc(s.area)}</td>
-              <td>${esc(s.phone)}</td>
-              <td>${esc(s.priceText)}</td>
-              <td>${esc(s.offer||'—')}</td>
-            </tr>`).join('') : `<tr><td colspan="8" style="text-align:center;padding:40px;color:var(--muted)">No vendor applications yet.</td></tr>`}
-        </tbody>
-      </table>
-    </div>
-
-    <p style="font-size:12.5px;color:var(--muted);margin-top:20px">⚠️ This dashboard is a front-end demo only. Before going live, move leads to a real backend (Supabase/Firebase) with authentication and the DPDP consent flow.</p>
+  </div>`;
+  return `<div class="wrap" style="padding:30px 16px 70px">
+    <div class="sec-head"><div><h1>Admin dashboard</h1><p>Signed in as ${esc(adminSession.email)}</p></div><button class="btn btn-ghost btn-sm" onclick="adminSignOut()">Sign out</button></div>
+    <div class="disclaimer">Private submissions are visible only to authorized admins. This page is read-only.</div>
+    <div id="adminContent" aria-live="polite" style="margin-top:18px"><p>Loading submissions…</p></div>
   </div>`;
 }
 
-/* ============================================================
-   QUOTE MODAL
-   ============================================================ */
+async function adminLogin(e){
+  e.preventDefault();
+  const form = e.target;
+  const button = form.querySelector('button[type="submit"]');
+  const status = $('#adminStatus');
+  const passwordInput = form.elements.password;
+  const buttonLabel = button.textContent;
+  button.disabled = true;
+  button.textContent = 'Signing in…';
+  status.hidden = false;
+  status.textContent = 'Signing in…';
+  try{
+    const response = await fetch(`${SUPABASE_URL}/auth/v1/token?grant_type=password`,{
+      method:'POST',
+      headers:{apikey:SUPABASE_PUBLISHABLE_KEY,'Content-Type':'application/json'},
+      body:JSON.stringify({
+        email:String(form.elements.email.value||'').trim(),
+        password:String(passwordInput.value||'')
+      })
+    });
+    if(!response.ok){
+      if(response.status===400 || response.status===401) throw new Error('Sign-in failed. Check the email, password, and email-confirmation status.');
+      if(response.status===429) throw new Error('Too many sign-in attempts. Wait a few minutes and try again.');
+      throw new Error('Supabase sign-in is unavailable. Please try again later.');
+    }
+    const auth = await response.json();
+    const accessToken = String(auth.access_token||'');
+    const userId = String(auth.user?.id||'');
+    if(!accessToken || !userId) throw new Error('Supabase did not return a valid sign-in session.');
+    const membershipResponse = await fetch(`${SUPABASE_URL}/rest/v1/admin_users?select=user_id&limit=1`,{
+      headers:supabaseHeaders(accessToken)
+    });
+    if(!membershipResponse.ok){
+      if(membershipResponse.status===404) throw new Error('Admin access is not set up yet. Run the admin migration and bootstrap SQL from the supabase folder.');
+      throw new Error('Could not verify admin access. Check the admin migration and try again.');
+    }
+    const memberships = await membershipResponse.json();
+    if(!Array.isArray(memberships) || !memberships.some(row=>row.user_id===userId)){
+      adminNotice='This account is not authorized yet. Run supabase/admin-bootstrap.sql after replacing its email placeholder with your Supabase Auth email.';
+      router();
+      return;
+    }
+    adminSession = {accessToken,email:String(auth.user.email||form.elements.email.value||'')};
+    adminNotice='';
+    router();
+  }catch(error){
+    status.hidden = false;
+    status.textContent = error instanceof Error ? error.message : 'Sign-in failed. Please try again.';
+  }finally{
+    passwordInput.value = '';
+    button.disabled = false;
+    button.textContent = buttonLabel;
+  }
+}
+
+async function fetchAdminRows(table, accessToken){
+  if(!ADMIN_DATA_TABLES.has(table)) throw new Error('Unsupported admin data request.');
+  const response = await fetch(`${SUPABASE_URL}/rest/v1/${table}?select=*&order=created_at.desc&limit=200`,{
+    headers:supabaseHeaders(accessToken)
+  });
+  if(!response.ok){
+    console.error('Admin data request rejected with HTTP status',response.status);
+    const error = new Error(response.status===401 || response.status===403 ? 'Admin session expired or access was revoked.' : 'Could not load submissions. Check the admin database policies and try again.');
+    error.status = response.status;
+    throw error;
+  }
+  const rows = await response.json();
+  if(!Array.isArray(rows)) throw new Error('Supabase returned an unexpected response.');
+  return rows;
+}
+
+function renderAdminRows(inquiries, applications){
+  const formatDate = value => {
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? '' : date.toLocaleString();
+  };
+  const inquiryRows = inquiries.length ? `<div class="tablewrap"><table><thead><tr><th>Received</th><th>Name</th><th>Contact</th><th>Example</th><th>City</th><th>Date</th><th>Guests</th><th>Budget</th><th>Notes</th></tr></thead><tbody>${inquiries.map(row=>`<tr><td>${esc(formatDate(row.created_at))}</td><td>${esc(row.name)}</td><td>${esc(row.contact)}</td><td>${esc(row.example_name)}</td><td>${esc(row.city)}</td><td>${esc(row.event_date||'')}</td><td>${esc(row.guest_count??'')}</td><td>${esc(row.budget_band||'')}</td><td style="white-space:normal">${esc(row.message||'')}</td></tr>`).join('')}</tbody></table></div>` : '<p>No planning inquiries yet.</p>';
+  const applicationRows = applications.length ? `<div class="tablewrap"><table><thead><tr><th>Received</th><th>Business</th><th>Contact</th><th>Category</th><th>City / locality</th><th>Budget</th><th>Price information</th><th>Description</th></tr></thead><tbody>${applications.map(row=>`<tr><td>${esc(formatDate(row.created_at))}</td><td>${esc(row.business_name)}</td><td>${esc(row.contact)}</td><td>${esc(catOf(row.category).name)}</td><td>${esc(row.city)} ${esc(row.locality||'')}</td><td>${esc(row.budget_band||'')}</td><td>${esc(row.price_info||'')}</td><td style="white-space:normal">${esc(row.description||'')}</td></tr>`).join('')}</tbody></table></div>` : '<p>No vendor applications yet.</p>';
+  return `<section class="panel"><h2>Planning inquiries (${inquiries.length})</h2>${inquiryRows}</section><section class="panel" style="margin-top:18px"><h2>Vendor applications (${applications.length})</h2>${applicationRows}</section>`;
+}
+
+async function loadAdminDashboard(){
+  const container = $('#adminContent');
+  const session = adminSession;
+  if(!container || !session) return;
+  try{
+    const [inquiries,applications] = await Promise.all([
+      fetchAdminRows('wedding_inquiries',session.accessToken),
+      fetchAdminRows('vendor_applications',session.accessToken)
+    ]);
+    if(adminSession!==session) return;
+    container.innerHTML = renderAdminRows(inquiries,applications);
+  }catch(error){
+    if(adminSession!==session) return;
+    if(error.status===401 || error.status===403){
+      adminSession = null;
+      adminNotice = 'Your admin session expired or access was revoked. Sign in again.';
+      router();
+      return;
+    }
+    container.innerHTML = `<div class="disclaimer" role="alert">${esc(error instanceof Error ? error.message : 'Could not load submissions.')}</div><button class="btn btn-ghost btn-sm" style="margin-top:12px" onclick="loadAdminDashboard()">Try again</button>`;
+  }
+}
+
+async function adminSignOut(){
+  const session = adminSession;
+  adminSession = null;
+  adminNotice = '';
+  router();
+  if(!session) return;
+  try{
+    const response = await fetch(`${SUPABASE_URL}/auth/v1/logout`,{
+      method:'POST',
+      headers:supabaseHeaders(session.accessToken)
+    });
+    if(!response.ok) console.error('Supabase sign-out rejected with HTTP status',response.status);
+  }catch(error){
+    console.error('Supabase sign-out failed:',error);
+  }
+}
+
 function openQuote(id){
   const v = vendorById(id);
-  if (!v) return;
-  $('#modal').innerHTML = `
-    <button class="close" onclick="closeModal()" aria-label="Close">×</button>
-    <h3>Request a quote</h3>
-    <p class="sub">${esc(v.name)} · ${esc(v.area)}, ${esc(v.city)}</p>
-    <form onsubmit="submitQuote(event,'${v.id}')">
-      <div class="form-grid">
-        <div><label class="lbl">Your name *</label><input class="inp" name="name" required placeholder="Full name"></div>
-        <div><label class="lbl">Mobile number *</label><input class="inp" name="phone" required inputmode="numeric" maxlength="10" placeholder="10-digit mobile"></div>
-        <div><label class="lbl">Event date</label><input class="inp" name="eventDate" type="date"></div>
-        <div><label class="lbl">Guest count</label><input class="inp" name="guests" type="number" min="0" placeholder="e.g. 300"></div>
-        <div class="full"><label class="lbl">Budget band</label>
-          <select class="inp" name="budget">
-            <option value="">Select budget</option>
-            ${BANDS.map(b => `<option>${b.label}</option>`).join('')}
-          </select>
-        </div>
-        <div class="full"><label class="lbl">Message</label><textarea class="inp" name="message" placeholder="Any specific requirements?"></textarea></div>
-        <div class="full">
-          <label style="display:flex;gap:9px;align-items:flex-start;font-size:12.5px;color:var(--muted)">
-            <input type="checkbox" name="consent" required style="margin-top:3px">
-            <span>I agree to be contacted by this vendor on WhatsApp/phone, and consent to my details being stored under the DPDP Act 2023.</span>
-          </label>
-          <div class="err" id="qErr"></div>
-        </div>
-        <div class="full"><button class="btn btn-primary btn-block" type="submit">Send quote request</button></div>
-      </div>
-    </form>`;
+  if(!v) return;
+  modalReturnFocus = document.activeElement;
+  $('#modal').innerHTML = `<button class="close" onclick="closeModal()" aria-label="Close">×</button><h3>Send a planning inquiry</h3><p class="sub">${esc(v.name)} · sample profile only</p>
+    <div class="disclaimer" style="margin-bottom:18px">Your inquiry will be sent to venue.com. This is an example profile, not a real provider. Do not include passwords, payment information, or other sensitive details.</div>
+    <form onsubmit="submitQuote(event,'${esc(v.id)}')"><div class="form-grid">
+      <div class="full"><label class="lbl" for="quoteName">Your name *</label><input class="inp" id="quoteName" name="name" required maxlength="100"></div>
+      <div class="full"><label class="lbl" for="quoteContact">Email or phone *</label><input class="inp" id="quoteContact" name="contact" required maxlength="120" autocomplete="off" placeholder="How should venue.com contact you?"></div>
+      <div><label class="lbl" for="quoteDate">Event date</label><input class="inp" id="quoteDate" name="eventDate" type="date"></div>
+      <div><label class="lbl" for="quoteGuests">Guest count</label><input class="inp" id="quoteGuests" name="guests" type="number" min="1" max="100000"></div>
+      <div class="full"><label class="lbl" for="quoteBudget">Budget band</label><select class="inp" id="quoteBudget" name="budget"><option value="">Not set</option>${BANDS.map(b=>`<option>${esc(b.label)}</option>`).join('')}</select></div>
+      <div class="full"><label class="lbl" for="quoteMessage">Planning notes</label><textarea class="inp" id="quoteMessage" name="message" maxlength="500"></textarea></div>
+      <div class="full"><label style="display:flex;gap:9px;align-items:flex-start;font-size:12.5px;color:var(--muted)"><input type="checkbox" name="consent" required style="margin-top:3px"><span>I agree to submit these details to venue.com so my planning inquiry can be reviewed.</span></label></div>
+      <div class="full"><button class="btn btn-primary btn-block" type="submit">Submit inquiry</button></div>
+    </div></form>`;
   $('#overlay').classList.add('open');
-  document.body.style.overflow = 'hidden';
+  document.body.style.overflow='hidden';
+  $('#quoteName').focus();
 }
-
+async function submitQuote(e,id){
+  e.preventDefault();
+  const vendor = vendorById(id);
+  if(!vendor) return;
+  const form = new FormData(e.target);
+  const button = e.submitter || e.target.querySelector('button[type="submit"]');
+  const buttonLabel = button ? button.textContent : '';
+  if(button){button.disabled=true;button.textContent='Sending…';}
+  try{
+    await sendSupabaseSubmission('wedding_inquiries',{
+      name:String(form.get('name')||'').trim(),
+      contact:String(form.get('contact')||'').trim(),
+      example_id:vendor.id,
+      example_name:vendor.name,
+      category:vendor.cat,
+      city:vendor.city,
+      event_date:String(form.get('eventDate')||'')||null,
+      guest_count:form.get('guests')?Number(form.get('guests')):null,
+      budget_band:String(form.get('budget')||''),
+      message:String(form.get('message')||'').trim()
+    });
+    closeModal();
+    toast('Inquiry submitted to venue.com.');
+  }catch(error){
+    console.error('Inquiry submission failed:', error);
+    toast(submissionErrorMessage(error));
+  }finally{
+    if(button){button.disabled=false;button.textContent=buttonLabel;}
+  }
+}
 function closeModal(){
   $('#overlay').classList.remove('open');
-  document.body.style.overflow = '';
+  document.body.style.overflow='';
+  if(modalReturnFocus && typeof modalReturnFocus.focus === 'function') modalReturnFocus.focus();
+  modalReturnFocus = null;
 }
-
-function submitQuote(e, id){
+async function submitVendor(e){
   e.preventDefault();
-  const f = e.target;
-  const phone = (f.phone.value || '').replace(/\D/g,'');
-  const err = $('#qErr');
-  if (!/^[6-9]\d{9}$/.test(phone)){
-    err.textContent = 'Please enter a valid 10-digit Indian mobile number starting with 6–9.';
-    err.style.display = 'block';
-    return;
+  const form = new FormData(e.target);
+  const button = e.submitter || e.target.querySelector('button[type="submit"]');
+  const buttonLabel = button ? button.textContent : '';
+  if(button){button.disabled=true;button.textContent='Sending…';}
+  try{
+    await sendSupabaseSubmission('vendor_applications',{
+      business_name:String(form.get('name')||'').trim(),
+      contact:String(form.get('contact')||'').trim(),
+      category:String(form.get('cat')||''),
+      city:String(form.get('city')||''),
+      locality:String(form.get('area')||'').trim(),
+      budget_band:String(form.get('band')||''),
+      price_info:String(form.get('priceText')||'').trim(),
+      description:String(form.get('about')||'').trim()
+    });
+    e.target.reset();
+    toast('Application submitted to venue.com for review.');
+  }catch(error){
+    console.error('Vendor application submission failed:', error);
+    toast(submissionErrorMessage(error));
+  }finally{
+    if(button){button.disabled=false;button.textContent=buttonLabel;}
   }
-  const v = vendorById(id);
-  saveLead({
-    created: new Date().toISOString(),
-    name: f.name.value.trim(),
-    phone,
-    vendorId: v.id,
-    vendorName: v.name,
-    cat: v.cat,
-    city: v.city,
-    eventDate: f.eventDate.value,
-    guests: f.guests.value,
-    budget: f.budget.value,
-    message: f.message.value.trim()
-  });
-  closeModal();
-  toast('✓ Quote request sent — the vendor will respond within ' + v.responseTime);
-}
-
-/* ============================================================
-   VENDOR APPLICATION
-   ============================================================ */
-function submitVendor(e){
-  e.preventDefault();
-  const f = e.target;
-  const phone = (f.phone.value || '').replace(/\D/g,'');
-  if (!/^[6-9]\d{9}$/.test(phone)){
-    toast('Please enter a valid 10-digit mobile number.');
-    return;
-  }
-  const subs = (() => { try { return JSON.parse(localStorage.getItem('ss_vendors') || '[]'); } catch(err){ return []; } })();
-  subs.unshift({
-    created: new Date().toISOString(),
-    name: f.name.value.trim(),
-    cat: f.cat.value,
-    city: f.city.value,
-    area: f.area.value.trim(),
-    band: f.band.value,
-    priceText: f.priceText.value.trim(),
-    phone,
-    capacity: f.capacity.value,
-    offer: f.offer.value.trim(),
-    offerTerms: f.offerTerms.value.trim(),
-    about: f.about.value.trim()
-  });
-  localStorage.setItem('ss_vendors', JSON.stringify(subs));
-  f.reset();
-  toast('✓ Application received. Our team will call you within 24 hours.');
 }
 
 /* ============================================================
    ADMIN ACTIONS
    ============================================================ */
-function exportCSV(){
-  const leads = getLeads();
-  if (!leads.length){ toast('No leads to export yet.'); return; }
-  const head = ['Received','Name','Phone','Vendor','Category','City','Event date','Guests','Budget','Message'];
-  const rows = leads.map(l => [
-    new Date(l.created).toLocaleString('en-IN'),
-    l.name, l.phone, l.vendorName, catOf(l.cat).name, l.city,
-    l.eventDate || '', l.guests || '', l.budget || '', l.message || ''
-  ]);
-  const csv = [head, ...rows]
-    .map(r => r.map(c => '"' + String(c).replace(/"/g,'""') + '"').join(','))
-    .join('\n');
-  const blob = new Blob([csv], {type:'text/csv;charset=utf-8;'});
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = 'shaadisetu-leads-' + new Date().toISOString().slice(0,10) + '.csv';
-  a.click();
-  URL.revokeObjectURL(a.href);
-}
-function clearLeads(){
-  if (!confirm('Delete all stored leads? This cannot be undone.')) return;
-  localStorage.removeItem('ss_leads');
-  router();
-  toast('All leads cleared.');
-}
-
 /* ============================================================
    INTERACTIONS
    ============================================================ */
 function doHeroSearch(){
   state.cat  = $('#hCat').value;
   state.city = $('#hCity').value;
+  state.area = $('#hArea').value;
+  if(state.area !== 'all') state.city = 'all';
   state.band = $('#hBand').value;
   $('#navCity').value = state.city;
   location.hash = '#/search';
 }
 function pickCat(id){ state.cat = id; state.band = 'all'; location.hash = '#/search'; }
-function applyFilter(key, val){ state[key] = val; router(); }
-function resetFilters(){ state.cat='all'; state.band='all'; state.guests=''; state.q=''; router(); }
+function applyFilter(key, val){ state[key] = val; if(key==='city') state.area='all'; if(key==='area' && val!=='all') state.city='all'; router(); }
+function resetFilters(){ state.cat='all'; state.city='all'; state.area='all'; state.band='all'; state.guests=''; state.q=''; router(); }
 
 document.getElementById('navCity').addEventListener('change', e => {
   state.city = e.target.value;
+  state.area = 'all';
   router();
 });
 
@@ -968,13 +927,22 @@ document.getElementById('navCity').addEventListener('change', e => {
    ============================================================ */
 function router(){
   const hash = location.hash.slice(1) || '/';
-  const parts = hash.split('/').filter(Boolean);
+  const [path, query=''] = hash.split('?');
+  const parts = path.split('/').filter(Boolean);
+  const params = new URLSearchParams(query);
   const app = $('#app');
 
+  if(CITIES.includes(state.city)) $('#navCity').value = state.city;
+  if(parts[0] === 'search' && params.has('cat')) state.cat = params.get('cat');
   if (parts[0] === 'vendor')       app.innerHTML = renderVendor(parts[1]);
   else if (parts[0] === 'search')  app.innerHTML = renderSearch();
+  else if (parts[0] === 'planner') app.innerHTML = renderPlanner();
+  else if (parts[0] === 'saved')   app.innerHTML = renderSaved();
   else if (parts[0] === 'list')    app.innerHTML = renderListBusiness();
-  else if (parts[0] === 'admin')   app.innerHTML = renderAdmin();
+  else if (parts[0] === 'admin') {
+    app.innerHTML = renderAdmin();
+    if(adminSession) loadAdminDashboard();
+  }
   else                             app.innerHTML = renderHome();
 
   window.scrollTo({ top: 0, behavior: 'instant' });
@@ -986,7 +954,16 @@ router();
 
 // close modal on overlay click / escape
 $('#overlay').addEventListener('click', e => { if (e.target.id === 'overlay') closeModal(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+document.addEventListener('keydown', e => {
+  if(e.key === 'Escape') closeModal();
+  if(e.key !== 'Tab' || !$('#overlay').classList.contains('open')) return;
+  const focusable = [...$('#modal').querySelectorAll('button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),a[href]')].filter(el=>el.offsetParent!==null);
+  if(!focusable.length) return;
+  const first = focusable[0];
+  const last = focusable[focusable.length-1];
+  if(e.shiftKey && document.activeElement===first){e.preventDefault();last.focus();}
+  else if(!e.shiftKey && document.activeElement===last){e.preventDefault();first.focus();}
+});
 </script>
 </body>
 </html>
